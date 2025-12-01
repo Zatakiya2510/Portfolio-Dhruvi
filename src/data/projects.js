@@ -25,7 +25,7 @@ const projects =
     },
     {
       "id": 3,
-      "title": "Health Checker",
+      "title": "Decision Prediction",
       "desc": "Developed an AI-based Health Checker system recommending medicines and precautions based on user symptoms. Implemented SVC and Random Forest algorithms in Python to predict diseases. Designed a responsive interface with HTML, CSS, and Bootstrap. Deployed on Render.",
       "tech": ["Python", "SVC", "Random Forest", "HTML", "CSS", "Bootstrap"],
       "github": "https://github.com/DhruviSapovadiya29/health-check",
